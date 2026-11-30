@@ -1,0 +1,1467 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Bauhaus" id="4668-e411-f37b-a531" authorContact="info@mcic.it" authorName="Davide Desana (Mutant Chronicles Italian Club)" authorUrl="www.mcic.it" battleScribeVersion="2.03" gameSystemId="sys-1cd8-f0c0-b396-7b7d" gameSystemRevision="1" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <readme>Copyright Res Nova LLC, Heroic Signatures, 2024</readme>
+  <entryLinks>
+    <entryLink name="Venusian Rangers Trooper" id="0768-35b1-302d-7ac3" collective="false" hidden="false" import="true" targetId="693c-c756-d911-84db" type="selectionEntry"/>
+    <entryLink name="Venusian Rangers Leader" id="46b5-de49-837a-eff7" collective="false" hidden="false" import="true" targetId="bbdf-f567-439e-157a" type="selectionEntry"/>
+    <entryLink name="Venusian Rangers HMG Support" id="2918-cace-2305-5258" collective="false" hidden="false" import="true" targetId="7a55-669e-53b0-1a20" type="selectionEntry"/>
+    <entryLink name="Venusian Rangers Medic Specialist" id="d6af-d0f1-918c-5fa4" collective="false" hidden="false" import="true" targetId="e3bd-1be8-2916-de14" type="selectionEntry"/>
+    <entryLink name="Blitzers Leader" id="0f0a-c849-82bf-2f17" collective="false" hidden="false" import="true" targetId="46ea-dafd-1e05-a059" type="selectionEntry"/>
+    <entryLink name="Blitzers Operator Specialist" id="cfcc-acd6-c530-e6d2" collective="false" hidden="false" import="true" targetId="247b-a2a5-f4a3-3763" type="selectionEntry"/>
+    <entryLink name="Blitzers FT Support" id="f1f8-1fc5-c1dd-d73c" collective="false" hidden="false" import="true" targetId="78fb-c5a2-c985-2344" type="selectionEntry"/>
+    <entryLink name="Blitzers Trooper" id="15d7-da11-0262-5bb0" collective="false" hidden="false" import="true" targetId="eb82-6109-9a3d-6af9" type="selectionEntry"/>
+    <entryLink name="Etoiles Mortant Leader" id="7274-a5df-a414-d670" collective="false" hidden="false" import="true" targetId="27ff-60b9-b9ed-8506" type="selectionEntry"/>
+    <entryLink name="Etoiles Mortant Support" id="b432-5edc-cecf-36cf" collective="false" hidden="false" import="true" targetId="c2b6-40d2-1736-1fc6" type="selectionEntry"/>
+    <entryLink name="Etoiles Mortant Trooper" id="cf1c-1bf9-dba5-f71b" collective="false" hidden="false" import="true" targetId="da5d-36e0-7a11-06e0" type="selectionEntry"/>
+    <entryLink name="Fire Support" id="0c3c-2db8-8457-4f0e" collective="false" hidden="false" import="true" targetId="13f5-52d1-4965-803e" type="selectionEntry"/>
+    <entryLink name="Reliability" id="d455-277c-4107-1e8f" collective="false" hidden="false" import="true" targetId="1fb3-ed52-f89a-18a2" type="selectionEntry"/>
+    <entryLink name="The Moment Has Come!" id="f75e-f98e-f74c-63a1" collective="false" hidden="false" import="true" targetId="8b28-1ef4-3337-04a9" type="selectionEntry"/>
+    <entryLink name="Command Helmet" id="e3cc-3cd8-0fc6-0538" collective="false" hidden="false" import="true" targetId="35cf-eb9e-bbe8-2186" type="selectionEntry"/>
+    <entryLink name="Cybernetic Power Arm" id="27f3-f458-7101-6168" collective="false" hidden="false" import="true" targetId="3719-dc9e-9ed9-2401" type="selectionEntry"/>
+    <entryLink name="Extra Kit" id="e04e-6ebb-e6d5-781e" collective="false" hidden="false" import="true" targetId="b35c-50ef-eca0-c939" type="selectionEntry"/>
+    <entryLink name="Hyperactivator" id="7d76-e43e-06ec-4236" collective="false" hidden="false" import="true" targetId="5fcb-2261-e905-c5b7" type="selectionEntry"/>
+    <entryLink name="Intel Misdirection" id="da87-abc3-8f72-9232" collective="false" hidden="false" import="true" targetId="a9a5-49c1-4705-dc70" type="selectionEntry"/>
+    <entryLink name="Mission Critical" id="8383-8cd0-22c8-51a3" collective="false" hidden="false" import="true" targetId="de7b-84b3-7899-f7f2" type="selectionEntry"/>
+    <entryLink name="Agent Trooper" id="3ddc-a2ba-15f0-a262" collective="false" hidden="false" import="true" targetId="a210-db16-5a37-433d" type="selectionEntry"/>
+    <entryLink name="Redemption Assassin Trooper" id="9d6e-6b50-c682-2ea2" collective="false" hidden="false" import="true" targetId="7f8b-f692-dd93-f2ee" type="selectionEntry"/>
+    <entryLink name="Mortificators Trooper" id="afdc-2a22-bab8-1e19" collective="false" hidden="false" import="true" targetId="0484-1d7f-a752-fea3" type="selectionEntry"/>
+    <entryLink name="Undead Legionnaires Trooper" id="f6dd-09ab-74fd-a9a5" collective="false" hidden="false" import="true" targetId="c26d-d114-0481-8797" type="selectionEntry"/>
+    <entryLink name="Necromutants Trooper" id="aba6-9f1a-6f9b-9882" collective="false" hidden="false" import="true" targetId="b528-48b1-8692-9cbd" type="selectionEntry"/>
+    <entryLink name="Friedrich Wachtmeister" id="2015-adfe-a1f2-6407" collective="false" hidden="false" import="true" targetId="4404-7375-19f8-4e36" type="selectionEntry"/>
+    <entryLink name="Hussars Trooper" id="74a5-75f9-867f-966f" collective="false" hidden="false" import="true" targetId="aa9c-f8dd-c86b-917f" type="selectionEntry"/>
+    <entryLink name="Hussars Leader" id="8daa-208c-93d5-32c6" collective="false" hidden="false" import="true" targetId="d528-5b4c-e4da-b004" type="selectionEntry"/>
+    <entryLink name="Hussars Medic Specialist" id="792b-c521-155e-8695" collective="false" hidden="false" import="true" targetId="fef5-5e25-006d-11ab" type="selectionEntry"/>
+    <entryLink name="Hussars LMG Support" id="33f9-ac34-185c-6136" collective="false" hidden="false" import="true" targetId="8315-cf1b-808f-6ecd" type="selectionEntry"/>
+    <entryLink name="Jungle Kommando Trooper" id="933f-dc35-2617-ad3e" hidden="false" import="true" targetId="5317-49fa-b9b8-3262" type="selectionEntry"/>
+    <entryLink name="Jungle Kommando Leader" id="a164-4c3b-f7a5-9912" hidden="false" import="true" targetId="617a-efc8-edc1-8648" type="selectionEntry"/>
+    <entryLink name="Jungle Kommando Medic" id="66e7-d798-d88d-9691" hidden="false" import="true" targetId="80e4-76e6-14e0-af5a" type="selectionEntry"/>
+    <entryLink name="Jungle Kommando Support" id="64e3-f3f5-99ce-c1ad" hidden="false" import="true" targetId="16c6-682a-4ecd-db7c" type="selectionEntry"/>
+    <entryLink name="Armored Hussar Juggernaut" id="4cf5-15f7-b388-aea6" hidden="false" import="true" targetId="1a1c-9c9e-ad97-9b4e" type="selectionEntry"/>
+  </entryLinks>
+  <sharedProfiles>
+    <profile name="AG-17 Assault Rifle" id="f4c8-4ae6-b6ff-2917" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 12&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">12&quot;-36&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">12</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">20</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="MP-105 Handgun" id="c0b7-ed9e-62ef-a197" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">+0</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">12</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 6&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+1</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">6&quot;-18&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">12</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">20</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="MG-80 HMG" id="3283-a613-5d29-71da" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 24&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">14</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">24&quot;-48&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-2</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">13</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Burst (3), Recoil (4)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="HG-14 Shotgun" id="2389-0863-c4af-6d93" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 6&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+1</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">13x2</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">6&quot;-18&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-2</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">11</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">20</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="MP-103 SMG" id="a318-1f7c-22e2-7782" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 6&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">6&quot;-18&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">11</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Burst (2)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="PSG-99 Sniper Rifle" id="2f05-4204-9715-5ceb" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 24&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+1</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">14</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">24&quot;-48&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">+1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">13</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">20</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Accurate (3)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="HI-EX Grenades" id="e0ec-e739-f82e-acf6" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">-</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">-</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">-</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">ST+4&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-2</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">14</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Anti-Tank, Explosive (1), Indirect</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="MG-40 LMG" id="5ab1-e1da-6484-fb97" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 12&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">13</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">12&quot;-36&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">13</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Burst (2), Recoil (3)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="AZ-60 Rotary Shotgun" id="d40c-fe85-8ea9-20d2" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 8&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+2</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12x2</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">8&quot;-18&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-2</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">10</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Burst (2)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Machete" id="5203-ffae-7fb6-e610" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-1</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">ST+8</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">-</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">-</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">-</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">-</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">-</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">20</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Reach (1), Vicious</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="AZ-61 Twin Rotary Shotgun" id="299f-d8fb-0b0e-24cd" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 12&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+4</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12x2</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">12&quot;-24&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">+0</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">10</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">18</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Burst (2), Vicious, Suppressive</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="JS-66 Flamethrower" id="db96-95d1-04a6-4cdd" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 12&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">13</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">12&quot;-36&quot;</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">13</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Continuous, Projected</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Hydraulic Fists" id="2f39-a739-03b8-ad7a" hidden="false" typeId="032c-ece5-f330-d31d" typeName="Weapon">
+      <characteristics>
+        <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">+0</characteristic>
+        <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">ST+9</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">-</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">-</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">-</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">-</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">-</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">18</characteristic>
+        <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Executioner (3)</characteristic>
+      </characteristics>
+    </profile>
+  </sharedProfiles>
+  <sharedSelectionEntries>
+    <selectionEntry name="Venusian Rangers Trooper" id="693c-c756-d911-84db" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Trooper" id="c7c6-1183-f1ed-775e" hidden="false" primary="true" targetId="725b-d635-3d7a-e6ae"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="e8ea-d530-304d-40fc" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="17d9-16dd-ce21-f7c3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="dd9d-47fa-8314-3807" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="AG-17 Assault Rifle" id="5cda-00a5-753a-d00a" collective="false" hidden="false" import="true" targetId="95b1-4fcf-3412-e906" type="selectionEntry">
+          <constraints>
+            <constraint id="ceb4-e5b7-c43b-7409" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="08fd-73c3-ea4e-d3e8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Determination" id="6f7d-fe17-ba55-b9dc" hidden="false" targetId="89c6-0beb-4967-9757" type="rule"/>
+        <infoLink name="Camouflage (1)" id="1be2-c795-4154-9178" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Precise Senses" id="3fa1-5c27-96c2-cf64" hidden="false" targetId="78f7-715f-f369-37be" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Venusian Rangers Trooper" id="d697-5c0d-0139-a335" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">14</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">12</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Venusian Rangers HMG Support" id="7a55-669e-53b0-1a20" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Support" id="0c9b-19af-b60a-bc22" hidden="false" primary="true" targetId="72e5-3998-27b5-2257"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="3"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="ecb3-14e3-44bd-a1d4" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="1ee7-a655-fbaf-3fa5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b9c8-e892-f459-0160" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="MG-80 HMG" id="e70d-9b45-b1bd-38d2" collective="false" hidden="false" import="true" targetId="a47a-ff0a-bb8b-3245" type="selectionEntry">
+          <constraints>
+            <constraint id="5f44-697c-ffff-4ed5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="205c-52fb-8a15-bd69" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Determination" id="2bd7-2730-68a1-4367" hidden="false" targetId="89c6-0beb-4967-9757" type="rule"/>
+        <infoLink name="Camouflage (1)" id="6033-a411-f6de-5968" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Precise Senses" id="0298-9059-11eb-391c" hidden="false" targetId="78f7-715f-f369-37be" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Venusian Rangers HMG Support" id="815b-b61c-8c7e-7d2f" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">14</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">12</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Venusian Rangers Leader" id="bbdf-f567-439e-157a" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="c56d-73d9-0212-a646" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="a5da-e8cf-648f-a36a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="5"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-3"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="2781-bce5-da74-d34c" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="9810-b411-6cc7-cb3d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8cff-6f0c-1082-d15b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="HG-14 Shotgun" id="1630-32e8-fb6d-80b8" collective="false" hidden="false" import="true" targetId="d980-a576-21db-3a64" type="selectionEntry">
+          <constraints>
+            <constraint id="2b44-b37c-b951-6eff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4760-0d94-3e1d-e8e1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Determination" id="71bc-ac66-00aa-6dfd" hidden="false" targetId="89c6-0beb-4967-9757" type="rule"/>
+        <infoLink name="Camouflage (1)" id="a06e-1f5e-c11d-eb71" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Command (Venusian Rangers)" id="9b51-1b23-1e80-9266" hidden="false" targetId="dc57-80fa-b920-c656" type="rule"/>
+        <infoLink name="Inspire" id="53a6-0992-c28d-fa07" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+        <infoLink name="Precise Senses" id="9aed-5902-027a-4885" hidden="false" targetId="78f7-715f-f369-37be" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="a5da-e8cf-648f-a36a" type="increment" value="1">
+          <repeats>
+            <repeat childId="693c-c756-d911-84db" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Venusian Rangers Leader" id="5892-25a0-9d5c-bf65" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">15</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">12</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">14</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Venusian Rangers Medic Specialist" id="e3bd-1be8-2916-de14" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Specialist" id="5ff6-3359-bfc4-a5e6" hidden="false" primary="true" targetId="55c5-1db9-4a97-8ddd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="c1e9-8076-5d5e-53b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="9e26-7e84-b39c-3291" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="c0fe-383d-99de-ab28" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7506-fa7a-6245-e9b5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="AG-17 Assault Rifle" id="bfc4-c680-4bab-c862" collective="false" hidden="false" import="true" targetId="95b1-4fcf-3412-e906" type="selectionEntry">
+          <constraints>
+            <constraint id="c445-afbb-02b3-26dc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="715a-a2e9-05f9-26bd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Determination" id="1045-30cf-f40d-760c" hidden="false" targetId="89c6-0beb-4967-9757" type="rule"/>
+        <infoLink name="Camouflage (1)" id="b64f-5587-61a0-a1ca" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="First Aid (12)" id="727f-ad7e-4a57-6709" hidden="false" targetId="e555-cabf-1f94-04b1" type="rule"/>
+        <infoLink name="Precise Senses" id="afcb-df3d-cf49-4451" hidden="false" targetId="78f7-715f-f369-37be" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="c1e9-8076-5d5e-53b1" type="increment" value="1">
+          <repeats>
+            <repeat childId="693c-c756-d911-84db" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Venusian Rangers Medic Specialist" id="a3c6-898b-8286-4dc3" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">14</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">12</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="MP-103 SMG" id="ac61-faac-a21d-2155" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="MP-103 SMG" id="0156-915b-b616-311c" hidden="false" targetId="a318-1f7c-22e2-7782" type="profile"/>
+        <infoLink name="Burst (2)" id="0c9b-3693-0413-117e" hidden="false" targetId="9afb-f7e9-f309-f445" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="HG-14 Shotgun" id="d980-a576-21db-3a64" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="HG-14 Shotgun" id="452e-b555-bd44-9107" hidden="false" targetId="2389-0863-c4af-6d93" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="AG-17 Assault Rifle" id="95b1-4fcf-3412-e906" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="AG-17 Assault Rifle" id="37c2-ae1f-399a-42b2" hidden="false" targetId="f4c8-4ae6-b6ff-2917" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="MG-80 HMG" id="a47a-ff0a-bb8b-3245" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="MG-80 HMG" id="36e9-574b-416a-10e9" hidden="false" targetId="3283-a613-5d29-71da" type="profile"/>
+        <infoLink name="Recoil (4)" id="c705-eb94-b492-ce54" hidden="false" targetId="4254-e2f3-1f4b-d782" type="rule"/>
+        <infoLink name="Burst (3)" id="b7ec-147e-3480-ab19" hidden="false" targetId="bd3c-3fd1-31a0-f4d9" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="MP-105 Handgun" id="40d7-3af0-dde8-5833" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="MP-105 Handgun" id="5051-14b1-9eba-4ae7" hidden="false" targetId="c0b7-ed9e-62ef-a197" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="PSG-99 Sniper Rifle" id="da6a-2f5e-b707-1aa5" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="PSG-99 Sniper Rifle" id="325c-eab3-741e-92b8" hidden="false" targetId="2f05-4204-9715-5ceb" type="profile"/>
+        <infoLink name="Accurate (3)" id="df70-0c3d-89f4-d086" hidden="false" targetId="e956-55f9-b831-3fc1" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Blitzers Trooper" id="eb82-6109-9a3d-6af9" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Trooper" id="43a2-7063-e150-8bce" hidden="false" primary="true" targetId="725b-d635-3d7a-e6ae"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="352e-8753-b03a-a19d" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="9a44-bf38-a4b7-d6b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4c73-dbc6-b984-8e50" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="MP-103 SMG" id="23c9-cc26-855f-f8c7" collective="false" hidden="false" import="true" targetId="ac61-faac-a21d-2155" type="selectionEntry">
+          <constraints>
+            <constraint id="19c3-96e3-da93-c805" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="040c-89d9-c17a-b790" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blitz" id="37aa-7cc9-af02-3d83" hidden="false" targetId="8ca5-ae28-a531-c385" type="rule"/>
+        <infoLink name="Trailblaze" id="1f39-2cb4-4be2-c29e" hidden="false" targetId="e3e2-a693-37a4-3eb7" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Blitzers Trooper" id="7378-08d8-fd0c-5307" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">21</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Blitzers Leader" id="46ea-dafd-1e05-a059" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="6f0d-d315-2534-287d" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="2ffa-260f-f281-bef0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="5"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="d889-fe05-1248-58b0" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="3e18-0a96-ab92-d7fc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bd47-81d9-98bf-1697" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="HG-14 Shotgun" id="edc9-1583-99c9-cd23" collective="false" hidden="false" import="true" targetId="d980-a576-21db-3a64" type="selectionEntry">
+          <constraints>
+            <constraint id="119d-4eea-ca26-56bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e4c0-ee58-a384-0d0f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blitz" id="59e8-e28c-fcf9-7492" hidden="false" targetId="8ca5-ae28-a531-c385" type="rule"/>
+        <infoLink name="Trailblaze" id="718f-9133-75f5-b7b2" hidden="false" targetId="e3e2-a693-37a4-3eb7" type="rule"/>
+        <infoLink name="Inspire" id="e46c-e888-39c2-3321" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+        <infoLink name="Command (Blitzers)" id="eacd-5ad5-f711-915e" hidden="false" targetId="9ef5-badd-6260-18c1" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="2ffa-260f-f281-bef0" type="increment" value="1">
+          <repeats>
+            <repeat childId="eb82-6109-9a3d-6af9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="2ffa-260f-f281-bef0" type="decrement" value="1">
+          <repeats>
+            <repeat childId="4404-7375-19f8-4e36" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Blitzers Leader" id="0128-8be1-202f-d836" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">14</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">14</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">21</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">14</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Blitzers Operator Specialist" id="247b-a2a5-f4a3-3763" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Specialist" id="2afc-1656-3f19-d38e" hidden="false" primary="true" targetId="55c5-1db9-4a97-8ddd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="ca04-e3c8-da40-c69f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="d3a4-f52f-266e-0845" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="e890-0b66-72fa-2b4b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3497-8d05-be4a-27d3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="MP-103 SMG" id="b203-25c5-3040-bb38" collective="false" hidden="false" import="true" targetId="ac61-faac-a21d-2155" type="selectionEntry">
+          <constraints>
+            <constraint id="9471-0cc6-79e5-b17f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0524-6468-f828-7827" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Frag Grenades" id="8ae6-14a3-73dd-9fe6" collective="false" hidden="false" import="true" targetId="8329-5527-93c5-9e83" type="selectionEntry">
+          <constraints>
+            <constraint id="70f6-0d99-0197-69c2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bc84-fce5-fb86-9c95" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Smoke Grenades" id="8b95-811a-f4ce-1a34" collective="false" hidden="false" import="true" targetId="a21f-e75a-b897-afc0" type="selectionEntry">
+          <constraints>
+            <constraint id="ed6f-100a-365e-c4e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="279e-d791-8de0-8e43" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blitz" id="1efb-e6d5-1b44-dabc" hidden="false" targetId="8ca5-ae28-a531-c385" type="rule"/>
+        <infoLink name="Trailblaze" id="79ef-d408-155a-1d57" hidden="false" targetId="e3e2-a693-37a4-3eb7" type="rule"/>
+        <infoLink name="Tactical" id="b1b6-c0aa-c554-b932" hidden="false" targetId="bb24-5e32-1ea5-89d0" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="ca04-e3c8-da40-c69f" type="increment" value="1">
+          <repeats>
+            <repeat childId="eb82-6109-9a3d-6af9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Blitzers Operator Specialist" id="2c90-ca0f-28b6-70f0" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">21</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Blitzers FT Support" id="78fb-c5a2-c985-2344" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Support" id="1d1d-ea57-a70a-1778" hidden="false" primary="true" targetId="72e5-3998-27b5-2257"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="1"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="d534-c425-b5ed-8c68" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="3573-7e23-f135-83b8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="de4b-0f5e-9a14-2e83" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Gehenna Puker" id="61bf-300b-93b2-289a" collective="false" hidden="false" import="true" targetId="1a52-130f-2140-58a5" type="selectionEntry">
+          <constraints>
+            <constraint id="25e8-5bed-ecfe-ba8a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="895f-f8d6-f61c-3722" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blitz" id="f2e9-8c05-fd66-b526" hidden="false" targetId="8ca5-ae28-a531-c385" type="rule"/>
+        <infoLink name="Trailblaze" id="d978-b8c4-fc2d-fd59" hidden="false" targetId="e3e2-a693-37a4-3eb7" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Blitzers FT Support" id="35b3-10d0-20ce-9bd9" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">21</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Etoiles Mortant Trooper" id="da5d-36e0-7a11-06e0" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Trooper" id="ca46-73a7-297f-1b4d" hidden="false" primary="true" targetId="725b-d635-3d7a-e6ae"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Punisher Handgun" id="6985-4322-2ec4-ddb0" collective="false" hidden="false" import="true" targetId="9dd0-7a0c-26c2-2a32" type="selectionEntry">
+          <constraints>
+            <constraint id="b562-0321-c31c-0bdd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="90c4-ff1d-dcc2-97e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Punisher Shortsword" id="9151-4bcf-fcf6-f8fe" collective="false" hidden="false" import="true" targetId="7f4c-4208-55ef-2fbc" type="selectionEntry">
+          <constraints>
+            <constraint id="db81-b752-4481-f2f5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e0e9-8270-ab84-306e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Awareness" id="9498-fdfb-00c4-bd88" hidden="false" targetId="49fd-f6db-33f6-c152" type="rule"/>
+        <infoLink name="Dodge" id="4362-fe16-2ade-d111" hidden="false" targetId="8009-b5b1-d147-7185" type="rule"/>
+        <infoLink name="Evasive (-2)" id="d148-692f-df0a-5ae9" hidden="false" targetId="e0f8-e581-e02a-ba21" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Etoiles Mortant Trooper" id="37b2-8788-1701-c270" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">5</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">15</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-2</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Etoiles Mortant Leader" id="27ff-60b9-b9ed-8506" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="440a-098c-0d17-d909" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="983d-66a1-d4f6-bc71" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="5"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Punisher Handgun" id="240b-ac66-fa97-49c9" collective="false" hidden="false" import="true" targetId="9dd0-7a0c-26c2-2a32" type="selectionEntry">
+          <constraints>
+            <constraint id="24d4-0881-6805-9051" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2677-291f-3685-3fb7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Punisher Shortsword" id="4bc7-cc00-976e-9bb8" collective="false" hidden="false" import="true" targetId="7f4c-4208-55ef-2fbc" type="selectionEntry">
+          <constraints>
+            <constraint id="7dd8-cad1-07ab-1bc7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="36aa-271a-a859-b2bd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Awareness" id="b377-38a8-4e7f-cc35" hidden="false" targetId="49fd-f6db-33f6-c152" type="rule"/>
+        <infoLink name="Dodge" id="0609-8786-bbcc-8797" hidden="false" targetId="8009-b5b1-d147-7185" type="rule"/>
+        <infoLink name="Evasive (-2)" id="f1e1-d8e4-e4f3-5923" hidden="false" targetId="e0f8-e581-e02a-ba21" type="rule"/>
+        <infoLink name="Command (Etoiles Mortant)" id="c691-eade-9290-3ff7" hidden="false" targetId="53a3-50f3-2475-7c69" type="rule"/>
+        <infoLink name="Inspire" id="fae9-c704-62b4-6931" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="983d-66a1-d4f6-bc71" type="increment" value="1">
+          <repeats>
+            <repeat childId="da5d-36e0-7a11-06e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Etoiles Mortant Leader" id="07bc-4eba-d85c-f5a6" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">5</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">16</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-2</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">15</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Etoiles Mortant Support" id="c2b6-40d2-1736-1fc6" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Support" id="679d-c585-48ce-5b24" hidden="false" primary="true" targetId="72e5-3998-27b5-2257"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Punisher Handgun" id="a6a3-0e64-1132-a3f3" collective="false" hidden="false" import="true" targetId="9dd0-7a0c-26c2-2a32" type="selectionEntry">
+          <constraints>
+            <constraint id="d753-b0a0-6073-75da" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="aecd-b357-d705-2f7b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="PSG-99 Sniper Rifle" id="2ec2-0324-9d8f-2294" collective="false" hidden="false" import="true" targetId="da6a-2f5e-b707-1aa5" type="selectionEntry">
+          <constraints>
+            <constraint id="5ade-feb0-4962-1411" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="852b-21f9-4eeb-a69f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Awareness" id="5122-8540-8faf-8dfa" hidden="false" targetId="49fd-f6db-33f6-c152" type="rule"/>
+        <infoLink name="Dodge" id="dbaa-a885-d334-a024" hidden="false" targetId="8009-b5b1-d147-7185" type="rule"/>
+        <infoLink name="Evasive (-2)" id="c1b9-437b-c709-a05a" hidden="false" targetId="e0f8-e581-e02a-ba21" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Etoiles Mortant Support" id="cf47-917f-31f1-60cf" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">5</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">15</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">6</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-2</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Fire Support" id="13f5-52d1-4965-803e" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Bauhaus Assets" id="197d-25d1-6692-1575" hidden="false" primary="true" targetId="955b-91bb-36e9-cacb"/>
+        <categoryLink name="Faction Assets" id="c005-74d7-203f-d5f1" hidden="false" primary="false" targetId="9680-a729-1b99-6ac1"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="5771-7ac5-7f21-75e2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="1"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <rules>
+        <rule name="Fire Support" id="c9a1-7f5a-2182-696f" hidden="false">
+          <description>Once per game, in the Start Turn Phase of any Turn, designate up to two Enemy Units within 12” of each other and at least 8” from any Friendly Unit. For the duration of that Turn, those designated Enemy Units may not perform Ambush or Counterattack Reactions.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Reliability" id="1fb3-ed52-f89a-18a2" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Bauhaus Assets" id="ed63-cd06-caca-bc73" hidden="false" primary="true" targetId="955b-91bb-36e9-cacb"/>
+        <categoryLink name="Faction Assets" id="966c-8672-76d3-a5e6" hidden="false" primary="false" targetId="9680-a729-1b99-6ac1"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="fac4-7179-096b-34c8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="1"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <rules>
+        <rule name="Reliability" id="0831-db10-0f1b-a60c" hidden="false">
+          <description>For one Turn per game, selected in the Start Turn Phase of that Turn, when any Friendly Unit’s Shoot Action results in a Critical Failure, the Unit does not receive a Reload Counter.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="The Moment Has Come!" id="8b28-1ef4-3337-04a9" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Bauhaus Assets" id="113c-87f6-cb0f-8ff5" hidden="false" primary="true" targetId="955b-91bb-36e9-cacb"/>
+        <categoryLink name="Faction Assets" id="6a2e-67fb-0764-a362" hidden="false" primary="false" targetId="9680-a729-1b99-6ac1"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="24ca-b258-e112-e990" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="1"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <rules>
+        <rule name="The Moment Has Come!" id="20e5-83c4-aee4-5c24" hidden="false">
+          <description>Once per game, before rolling for Initiative in the Start Turn Phase of any Turn after the first, this Force is considered to have rolled a “1”, regardless of actual result on the d20.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Friedrich Wachtmeister" id="4404-7375-19f8-4e36" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="4b0e-0fa1-c89f-8b01" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+        <categoryLink name="Unique" id="fd13-c28e-0352-e328" hidden="false" primary="false" targetId="06ea-dacd-a898-fd1b"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="ce17-5314-1cb1-26a2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="5"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-1"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="ed19-87d1-0ce6-7e4c" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="76f7-be84-bb4c-a66f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="656b-ceef-34d5-4d44" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="HG-14 Shotgun" id="0bea-bc01-8f4c-cb4b" collective="false" hidden="false" import="true" targetId="d980-a576-21db-3a64" type="selectionEntry">
+          <constraints>
+            <constraint id="53ce-643e-4eb5-a230" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="59e6-a3e5-9ffc-259a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="HI-EX Grenades" id="6aae-b7eb-818c-6581" collective="false" hidden="false" import="true" targetId="5da7-52aa-9683-015b" type="selectionEntry">
+          <constraints>
+            <constraint id="c6ce-9de8-dc3d-f61d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c957-2985-706f-90ee" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blitz" id="3ab5-3860-6a41-037f" hidden="false" targetId="8ca5-ae28-a531-c385" type="rule"/>
+        <infoLink name="Trailblaze" id="a8ac-51cc-f729-b8b0" hidden="false" targetId="e3e2-a693-37a4-3eb7" type="rule"/>
+        <infoLink name="Inspire" id="f7a9-f82a-7c0d-6ad2" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+        <infoLink name="Command (Blitzers)" id="a2be-648e-b009-2d8a" hidden="false" targetId="9ef5-badd-6260-18c1" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="ce17-5314-1cb1-26a2" type="set" value="1">
+          <conditions>
+            <condition childId="eb82-6109-9a3d-6af9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="greaterThan" value="0"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Friedrich Wachtmeister" id="e809-afc3-7f2b-025b" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">14</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">14</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">7</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">21</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">14</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="HI-EX Grenades" id="5da7-52aa-9683-015b" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="HI-EX Grenades" id="0f22-7cc4-f8c1-27d8" hidden="false" targetId="e0ec-e739-f82e-acf6" type="profile"/>
+        <infoLink name="Anti-Tank" id="c5ea-6968-dc47-8e3c" hidden="false" targetId="c72a-ba6f-f1e0-8c9a" type="rule"/>
+        <infoLink name="Explosive (1)" id="917a-d243-23ee-490f" hidden="false" targetId="982a-88e3-30cc-407e" type="rule"/>
+        <infoLink name="Indirect" id="9f36-2497-fb39-e6b7" hidden="false" targetId="a5ba-1f3a-3d3f-da7e" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Hussars Trooper" id="aa9c-f8dd-c86b-917f" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Trooper" id="0ee0-80d9-bc89-44f1" hidden="false" primary="true" targetId="725b-d635-3d7a-e6ae"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="3"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="749e-e008-46f8-9a77" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="992d-172a-e3af-9c55" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="801f-74fe-a108-fffe" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="AG-17 Assault Rifle" id="27ba-b112-2397-b55a" collective="false" hidden="false" import="true" targetId="95b1-4fcf-3412-e906" type="selectionEntry">
+          <constraints>
+            <constraint id="4f70-5650-410b-4f34" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="944b-a8d4-4ba9-1feb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Recruit" id="f6eb-ef4f-8e8b-5e6b" hidden="false" targetId="d494-f125-9c0c-ffcb" type="rule"/>
+        <infoLink name="Group (2)" id="fb4a-6a57-d61f-810c" hidden="false" targetId="352d-8896-aa7f-b53d" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Hussars Trooper" id="fd72-60c9-d63a-3844" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">10</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">4</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">10</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Hussars Medic Specialist" id="fef5-5e25-006d-11ab" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Specialist" id="e3d9-b9d2-0acb-08c0" hidden="false" primary="true" targetId="55c5-1db9-4a97-8ddd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="e8bf-e89e-82a8-ca06" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="3"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="f518-9c55-b127-182f" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="0def-de42-adbc-bbe4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5431-3326-65be-be85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="AG-17 Assault Rifle" id="0ff6-ce4e-60ee-6588" collective="false" hidden="false" import="true" targetId="95b1-4fcf-3412-e906" type="selectionEntry">
+          <constraints>
+            <constraint id="867d-b5bb-1ac6-1ba0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bd8b-bc97-7aa5-f12e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Recruit" id="7cdd-e040-4b47-2035" hidden="false" targetId="d494-f125-9c0c-ffcb" type="rule"/>
+        <infoLink name="Group (2)" id="6dd1-b856-5fed-c399" hidden="false" targetId="352d-8896-aa7f-b53d" type="rule"/>
+        <infoLink name="First Aid (11)" id="8a35-7d3e-d082-a36a" hidden="false" targetId="9bc8-cc39-5e31-1af9" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="e8bf-e89e-82a8-ca06" type="increment" value="1">
+          <repeats>
+            <repeat childId="aa9c-f8dd-c86b-917f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="2"/>
+          </repeats>
+        </modifier>
+        <modifier field="e8bf-e89e-82a8-ca06" type="decrement" value="1">
+          <repeats>
+            <repeat childId="1a1c-9c9e-ad97-9b4e" childName="Armored Hussar Juggernaut" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Hussars Medic Specialist" id="ceb3-d928-ae6f-5363" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">10</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">4</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">10</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="MG-40 LMG" id="52a8-6cf4-93d0-4a0e" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="0"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="MG-40 LMG" id="cf8e-99d8-9b61-5ebe" hidden="false" targetId="5ab1-e1da-6484-fb97" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Hussars LMG Support" id="8315-cf1b-808f-6ecd" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Support" id="20c4-ec25-dd1b-8973" hidden="false" primary="true" targetId="72e5-3998-27b5-2257"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="3"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="20fb-cd9c-e269-8220" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="edec-6f1e-5f80-0a70" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="61c8-9735-c4c3-43b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="MG-40 LMG" id="ae68-f969-5eac-24dd" collective="false" hidden="false" import="true" targetId="52a8-6cf4-93d0-4a0e" type="selectionEntry">
+          <constraints>
+            <constraint id="8c56-a33b-140a-a4f2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6d1b-a8e5-9fcb-a361" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Recruit" id="90f6-ae32-39ba-9e18" hidden="false" targetId="d494-f125-9c0c-ffcb" type="rule"/>
+        <infoLink name="Group (2)" id="e8e6-03f1-c185-1ac1" hidden="false" targetId="352d-8896-aa7f-b53d" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Hussars LMG Support" id="5dcf-2658-094a-1b81" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">10</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">4</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">10</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">12</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Hussars Leader" id="d528-5b4c-e4da-b004" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="112c-c484-7af9-f680" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="1ec7-24a7-9d1d-9061" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MP-105 Handgun" id="94d7-aa84-049a-c8cc" collective="false" hidden="false" import="true" targetId="40d7-3af0-dde8-5833" type="selectionEntry">
+          <constraints>
+            <constraint id="4fd5-9613-1347-903b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e424-212d-a92a-ed06" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="HG-14 Shotgun" id="a77c-77be-2b73-5e1a" collective="false" hidden="false" import="true" targetId="d980-a576-21db-3a64" type="selectionEntry">
+          <constraints>
+            <constraint id="050d-0338-8442-af07" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f5d6-d26b-4c81-c641" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Inspire" id="1799-14d0-98aa-3e7f" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+        <infoLink name="Group (2)" id="1c0b-4073-c2c5-e35e" hidden="false" targetId="352d-8896-aa7f-b53d" type="rule"/>
+        <infoLink name="Command (Hussars)" id="10bc-5fe5-809b-e647" hidden="false" targetId="8f23-3581-24d3-547d" type="rule"/>
+        <infoLink name="Recruit" id="a28a-7d41-b4a8-6174" hidden="false" targetId="d494-f125-9c0c-ffcb" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="1ec7-24a7-9d1d-9061" type="increment" value="1">
+          <repeats>
+            <repeat childId="aa9c-f8dd-c86b-917f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="2"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Hussars Leader" id="2baf-bda6-31c4-7030" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">11</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">4</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">0</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">22</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">10</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">14</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="AZ-60 Rotary Shotgun" id="c586-b1f4-302f-98c3" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="AZ-60 Rotary Shotgun" id="2774-9eef-0377-bf6a" hidden="false" targetId="d40c-fe85-8ea9-20d2" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Machete" id="1548-3352-ceab-98f9" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Machete" id="84a3-d038-c936-fccb" hidden="false" targetId="5203-ffae-7fb6-e610" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="AZ-61 Twin Rotary Shotgun" id="c005-c940-5dfe-f412" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="AZ-61 Twin Rotary Shotgun" id="e766-a042-410a-c3eb" hidden="false" targetId="299f-d8fb-0b0e-24cd" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="JS-66 Flamethrower" id="99ca-35ae-3eb5-a727" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="JS-66 Flamethrower" id="07b5-ef41-839a-9cf6" hidden="false" targetId="db96-95d1-04a6-4cdd" type="profile"/>
+        <infoLink name="Continuous" id="0b64-da0b-f5f1-331d" hidden="false" targetId="46af-c31b-eab2-43fc" type="rule"/>
+        <infoLink name="Projected" id="bcc8-0c65-2d61-a437" hidden="false" targetId="1830-9b13-7aa4-9922" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Hydraulic Fists" id="81da-836d-5d3d-5de9" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Hydraulic Fists" id="aefe-a0ad-493a-7552" hidden="false" targetId="2f39-a739-03b8-ad7a" type="profile"/>
+        <infoLink name="Executioner (3)" id="336f-76b4-d05f-c2b3" hidden="false" targetId="aa63-e0fa-c35b-2195" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Jungle Kommando Trooper" id="5317-49fa-b9b8-3262" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Trooper" id="72da-f254-4ffa-30e7" hidden="false" primary="true" targetId="725b-d635-3d7a-e6ae"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="AZ-60 Rotary Shotgun" id="a2fd-2520-4b9a-1cad" collective="false" hidden="false" import="true" targetId="c586-b1f4-302f-98c3" type="selectionEntry">
+          <constraints>
+            <constraint id="a549-eb88-5694-732d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c820-2c44-adec-1658" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Machete" id="7bfd-dae3-fb2a-761d" collective="false" hidden="false" import="true" targetId="1548-3352-ceab-98f9" type="selectionEntry">
+          <constraints>
+            <constraint id="6e5c-8ca3-8899-5bcf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="573e-2aed-2978-1715" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Camouflage (1)" id="aa96-9765-97cc-ab32" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Guerilla (10)" id="0f8e-84cf-1d31-8bd2" hidden="false" targetId="3667-d56d-c638-e87a" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Jungle Kommando Trooper" id="e5a4-0f9e-c581-991a" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Jungle Kommando Leader" id="617a-efc8-edc1-8648" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Leader" id="d140-c5be-7e37-e812" hidden="false" primary="true" targetId="2434-928d-ddd5-af2c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="263e-8c93-5938-490e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="5"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="-2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="AZ-60 Rotary Shotgun" id="9c95-a436-5bc3-78f7" collective="false" hidden="false" import="true" targetId="c586-b1f4-302f-98c3" type="selectionEntry">
+          <constraints>
+            <constraint id="ee0c-4fff-0ee8-df7a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1048-f6b1-eaab-538d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Machete" id="7084-63c1-7c1a-3ed5" collective="false" hidden="false" import="true" targetId="1548-3352-ceab-98f9" type="selectionEntry">
+          <constraints>
+            <constraint id="caf4-441a-09b8-a798" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bd7b-9655-7f03-22b9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Camouflage (1)" id="4f48-e697-6a6a-1e6f" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Guerilla (10)" id="464f-0606-3183-8460" hidden="false" targetId="3667-d56d-c638-e87a" type="rule"/>
+        <infoLink name="Inspire" id="6542-6126-a54b-ed2f" hidden="false" targetId="adfb-10cf-3cc0-efc8" type="rule"/>
+        <infoLink name="Command (Jungle Kommando)" id="5486-e318-2a62-d5c3" hidden="false" targetId="394f-0547-a566-92a5" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="263e-8c93-5938-490e" type="increment" value="1">
+          <repeats>
+            <repeat childId="5317-49fa-b9b8-3262" childName="Jungle Kommando Trooper" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Jungle Kommando Leader" id="9c47-bb11-4e64-19fe" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">15</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Jungle Kommando Medic" id="80e4-76e6-14e0-af5a" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Specialist" id="0b30-1f28-3bc9-cbaf" hidden="false" primary="true" targetId="55c5-1db9-4a97-8ddd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="253d-7762-28a1-69ae" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="AZ-60 Rotary Shotgun" id="2ade-89bf-4be7-382d" collective="false" hidden="false" import="true" targetId="c586-b1f4-302f-98c3" type="selectionEntry">
+          <constraints>
+            <constraint id="e230-15d5-6f97-59c8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2522-f12e-4999-24c5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Machete" id="3413-1c52-185f-4566" collective="false" hidden="false" import="true" targetId="1548-3352-ceab-98f9" type="selectionEntry">
+          <constraints>
+            <constraint id="ab7e-5528-940d-c624" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f350-4e35-95e4-daf1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Camouflage (1)" id="568b-36ec-281b-9d03" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Guerilla (10)" id="8938-0648-95eb-e0d1" hidden="false" targetId="3667-d56d-c638-e87a" type="rule"/>
+        <infoLink name="First Aid (11)" id="552c-e2fb-b6fb-051e" hidden="false" targetId="9bc8-cc39-5e31-1af9" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="253d-7762-28a1-69ae" type="increment" value="1">
+          <repeats>
+            <repeat childId="5317-49fa-b9b8-3262" childName="Jungle Kommando Trooper" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Jungle Kommando Medic" id="9f93-5a79-e1b7-7868" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Jungle Kommando Support" id="16c6-682a-4ecd-db7c" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Support" id="8776-319c-67db-a747" hidden="false" primary="true" targetId="72e5-3998-27b5-2257"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="4"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="2"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="AZ-61 Twin Rotary Shotgun" id="2d4b-e0ca-51a2-0c66" collective="false" hidden="false" import="true" targetId="c005-c940-5dfe-f412" type="selectionEntry">
+          <constraints>
+            <constraint id="7871-0f77-4cd4-da84" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c5cb-c799-f3df-f915" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Machete" id="7f1e-98b3-2eb4-c441" collective="false" hidden="false" import="true" targetId="1548-3352-ceab-98f9" type="selectionEntry">
+          <constraints>
+            <constraint id="6222-29ff-e5dd-e4b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8423-86bd-8b36-4e00" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Camouflage (1)" id="8820-fdcc-d267-cf83" hidden="false" targetId="f905-353e-70fd-5044" type="rule"/>
+        <infoLink name="Guerilla (10)" id="fd3a-9cb4-6b99-6a3e" hidden="false" targetId="3667-d56d-c638-e87a" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Jungle Kommando Support" id="aab7-e49d-b539-548b" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">12</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">12</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">5</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">-1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">20</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">2</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">13</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">30mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Armored Hussar Juggernaut" id="1a1c-9c9e-ad97-9b4e" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Specialist" id="386c-0354-2904-bbd3" hidden="false" primary="true" targetId="55c5-1db9-4a97-8ddd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="116b-da72-2d74-6a88" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Deployment Points" typeId="e87f-c529-f945-edc6" value="8"/>
+        <cost name=" Support Points" typeId="717d-dea5-cbca-8810" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="MG-40 LMG" id="e25a-1ff4-7489-2f45" collective="false" hidden="false" import="true" targetId="52a8-6cf4-93d0-4a0e" type="selectionEntry">
+          <constraints>
+            <constraint id="f34b-1462-91de-f6d0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1260-4091-5aa1-3898" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="JS-66 Flamethrower" id="45a2-f832-c6ea-d477" collective="false" hidden="false" import="true" targetId="99ca-35ae-3eb5-a727" type="selectionEntry">
+          <constraints>
+            <constraint id="0add-9c25-683f-6176" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a916-fa1c-aef7-6ca3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Hydraulic Fists" id="1f32-45a6-4016-4156" collective="false" hidden="false" import="true" targetId="81da-836d-5d3d-5de9" type="selectionEntry">
+          <constraints>
+            <constraint id="7634-e91d-35df-722c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d906-d790-f828-5609" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Aggressive" id="53bb-ef3f-9f9e-5143" hidden="false" targetId="e2ec-bc12-2843-ab77" type="rule"/>
+        <infoLink name="Fierce Charge" id="4e1f-6d62-5fe7-bfd9" hidden="false" targetId="ec33-299c-dda9-7a79" type="rule"/>
+        <infoLink name="Firing Stance" id="3101-608a-eab8-4426" hidden="false" targetId="0778-03a7-9d3b-14f0" type="rule"/>
+        <infoLink name="Shake It Off" id="420b-f4d5-e077-ef99" hidden="false" targetId="7e4c-0b6e-af0d-b6ee" type="rule"/>
+        <infoLink name="Volatile End (1, 12)" id="0828-ee15-350c-5cae" hidden="false" targetId="b3f2-3a81-c02a-c9f6" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="116b-da72-2d74-6a88" type="increment" value="1">
+          <repeats>
+            <repeat childId="aa9c-f8dd-c86b-917f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="2"/>
+          </repeats>
+        </modifier>
+        <modifier field="116b-da72-2d74-6a88" type="decrement" value="1">
+          <repeats>
+            <repeat childId="fef5-5e25-006d-11ab" childName="Hussars Medic Specialist" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Armored Hussar Juggernaut" id="3a3d-b7a6-9e96-9607" hidden="false" typeId="1a03-09ad-bee6-f0f2" typeName="Infantry">
+          <characteristics>
+            <characteristic name="MV" typeId="212a-67c7-c7cf-f82f">4</characteristic>
+            <characteristic name="MW" typeId="6d02-5d8a-a222-75c9">13</characteristic>
+            <characteristic name="CC" typeId="a7b8-a032-dc38-6288">13</characteristic>
+            <characteristic name="ST" typeId="8a61-1af6-ca5c-c54e">7</characteristic>
+            <characteristic name="DEF" typeId="798d-ee8e-fee2-1c35">+1</characteristic>
+            <characteristic name="AR" typeId="0367-47fc-0740-8c36">25</characteristic>
+            <characteristic name="W" typeId="73a2-1b0c-531f-0f83">3</characteristic>
+            <characteristic name="PW" typeId="219f-f922-bd64-d979">11</characteristic>
+            <characteristic name="LD" typeId="eb51-e95f-4471-62ab">13</characteristic>
+            <characteristic name="Base" typeId="5a6c-8675-00d7-e4b5">40mm</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>
