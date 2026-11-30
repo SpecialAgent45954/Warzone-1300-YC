@@ -197,13 +197,13 @@
       <characteristics>
         <characteristic name="CC Mod" typeId="7bee-9c2c-b1be-9459">-</characteristic>
         <characteristic name="CC DAM" typeId="8432-79b5-d720-59d6">-</characteristic>
-        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 12&quot;</characteristic>
-        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+0</characteristic>
-        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">13</characteristic>
-        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">12&quot;-36&quot;</characteristic>
-        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-1</characteristic>
-        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">13</characteristic>
-        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">19</characteristic>
+        <characteristic name="Short Range" typeId="0b60-94fc-a875-726e">Up to 10&quot;</characteristic>
+        <characteristic name="Short Mod" typeId="7eb1-899b-531d-0e9b">+4</characteristic>
+        <characteristic name="Short DAM" typeId="ab91-6983-89b2-69f9">12</characteristic>
+        <characteristic name="Long Range" typeId="08f5-bd74-d8fc-aa35">-</characteristic>
+        <characteristic name="Long Mod" typeId="dae2-f216-39e2-0627">-</characteristic>
+        <characteristic name="Long DAM" typeId="fbe2-39ba-81b8-fdec">-</characteristic>
+        <characteristic name="Crit Fail" typeId="7d4e-11e3-ad2b-8903">18</characteristic>
         <characteristic name="Special Abilities" typeId="b958-d1fb-67ff-ec9a">Continuous, Projected</characteristic>
       </characteristics>
     </profile>
